@@ -20,6 +20,10 @@ Welcome to the meteor-lean-startup-camp wiki!
 * [Demo] http://maodou-leaderboard.meteor.com
 * [Code] https://github.com/limingth/leaderboard
 
+### 3.1 leaderboard enhanced
+* [Demo] http://hero.meteor.com/
+* [Code] https://github.com/klbjlabs/hero
+
 ## 4. fakebook
 * [Demo] http://maodou-fakebook.meteor.com/
 * [Code] https://github.com/limingth/fakebook
