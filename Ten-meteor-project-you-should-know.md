@@ -7,6 +7,10 @@ Welcome to the meteor-lean-startup-camp wiki!
 4. DB Collection ( DataBase )
 5. Mongo (insert, remove, update, find)
 6. Router (render, go)
+6.1 Router.configure -> Layout
+6.2 Layout template -> {{> yield}}
+6.3 Router.js -> localhost:3000/messages -> this.render('messages');
+6.4 render('template_name') -> {{yield}}
 
 ## 1. hello
 * meteor create hello
