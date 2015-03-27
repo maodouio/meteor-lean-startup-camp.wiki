@@ -50,22 +50,36 @@ li@MacbookAir ~/Github/localmarket$ tree -L 2
 * client/templates/home.html
 * lib/router.js
 
+### Homepage 
+* client/templates/home.html
+* client/templates/home.js 
+
 ### Homepage Data
-* latestActivity
+#### 1 News
+* lib/news.js
+  - News = new Mongo.Collection('news');
+
+#### 2 Activities
+* What's Cooking
+  - activities
+* client/templates/home.js
+  - Activities.latest();
 * server/publications.js
   - Meteor.publish('latestActivity')
 * lib/router.js
   - HomeController 
   - Meteor.subscribe('latestActivity')
 
-### Homepage Items
-* client/templates/home.js 
-  - activities
-  - featuredRecipes
-* What's Cooking
-  - activities
+#### 3 Recipes
 * Our Recipes
   - featuredRecipes
+
+## What's Cooking
+### HTML View
+* client/templates/whats-cooking.html 
+  - activities
+### Data Model
+* lib/activities.js 
 
 ## Our Recipes
 ### HTML View
@@ -74,13 +88,6 @@ li@MacbookAir ~/Github/localmarket$ tree -L 2
 
 ### Data Model
 * lib/recipes-data.js 
-## What's Cooking
-### HTML View
-* client/templates/whats-cooking.html 
-  - activities
-
-### Data Model
-* lib/activities.js 
 
 ## resources
 ### splash app启动加载图片
