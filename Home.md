@@ -12,3 +12,9 @@ Welcome to the meteor-lean-startup-camp wiki!
 
 * [robomongo怎么看看服务器的数据](https://github.com/limingth/meteor-lean-startup-camp/issues/24)
   - [ruanyubo](https://github.com/ruanyubo) 贡献
+
+* [2015.03.06 毛豆网Meteor开发者交流日 Kevin 演讲视频](http://www.youku.com/playlist_show/id_23545469.html) 
+  - [刘吉洋](https://github.com/luckyyang) 贡献
+
+* [2015.03.13 毛豆网Meteor精益创业孵化营第一天 Kevin 讲课视频（百度盘地址）](http://pan.baidu.com/s/1sj2rxvv) 密码: jcxq
+  - [刘吉洋](https://github.com/luckyyang) 贡献
