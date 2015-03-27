@@ -1,8 +1,10 @@
-## Code Download
+## Code
+### Code Download
 * git clone https://github.com/kevingzhang/localmarket
 * meteor create --example localmarket
+* Demo at http://localmarket.meteor.com
 
-## Code Tree
+### Code Tree
 ```
 li@MacbookAir ~/Github/localmarket$ tree -L 2
 .
@@ -42,15 +44,20 @@ li@MacbookAir ~/Github/localmarket$ tree -L 2
 17 directories, 15 files
 ```
 
-### Homepage 
+## Homepage
+### Homepage Html
 * client/templates/app-body.html
 * client/templates/home.html
 * lib/router.js
 
-### Data
+### Homepage Data
 * latestActivity
 * server/publications.js
   - Meteor.publish('latestActivity')
 * lib/router.js
   - HomeController 
   - Meteor.subscribe('latestActivity')
+
+### Homepage Item
+* What's Cooking
+* Our Recipes
