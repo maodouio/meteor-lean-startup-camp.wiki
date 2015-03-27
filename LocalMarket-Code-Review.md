@@ -127,36 +127,33 @@ Meteor.publish('bookmarkCounts', function() {
 ```
 
 ### 1 What's Cooking
-#### HTML View
-* client/templates/whats-cooking.html 
+* HTML View
+  - client/templates/whats-cooking.html 
   - activities
-#### Data Model
-* lib/activities.js 
+* Data Model
+  - lib/activities.js 
 
 ### 2 Our Recipes
-#### HTML View
-* client/templates/recipes.html
-* client/templates/recipe-item.html 
-
-#### Data Model
-* lib/recipes-data.js 
+* HTML View
+  - client/templates/recipes.html
+  - client/templates/recipe-item.html 
+* Data Model
+  - lib/recipes-data.js 
 
 ### 3 News
-#### HTML View
-* client/templates/admin.html
-
-#### Data Model
-* lib/news.js 
+* HTML View
+  - client/templates/admin.html
+* Data Model
+  - lib/news.js 
 ```
 News = new Mongo.Collection('news');
 ```
 
 ### 4 Bookmarks
-#### HTML View
-* client/templates/bookmarks.html
-
-#### Data Model
-* lib/bookmarks.js 
+* HTML View
+  - client/templates/bookmarks.html
+* Data Model
+  - lib/bookmarks.js 
 ```
 BookmarkCounts = new Meteor.Collection('bookmarkCounts');
 ```
