@@ -188,8 +188,14 @@ BookmarkCounts = new Meteor.Collection('bookmarkCounts');
 
 ## Template Appliance 模版应用
 * users
+  - 网站注册用户
 * recipes
+  - 用户中内容的生产者，制造出的内容
 * activities
+  - 用户中内容的消费者，对内容的消费记录，可以是多次消费
 * bookmarks
+  - 用户对内容的关注，点赞，收藏，只能是一次
 * news
+  - 系统对所有用户的通知，也可以是未来的广告模型
 * notifications
+  - 系统对个别用户的个别提醒，可以用于用户订阅内容的更新提醒
