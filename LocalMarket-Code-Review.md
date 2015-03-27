@@ -67,6 +67,13 @@ li@MacbookAir ~/Github/localmarket$ tree -L 2
 * Our Recipes
   - featuredRecipes
 
+## Our Recipes
+### HTML View
+* client/templates/recipes.html
+* client/templates/recipe-item.html 
+
+### Data Model
+* lib/recipes-data.js 
 ## What's Cooking
 ### HTML View
 * client/templates/whats-cooking.html 
@@ -75,10 +82,22 @@ li@MacbookAir ~/Github/localmarket$ tree -L 2
 ### Data Model
 * lib/activities.js 
 
-## Our Recipes
-### HTML View
-* client/templates/recipes.html
-* client/templates/recipe-item.html 
+## resources
+### splash app启动加载图片
+* resources/splash/
 
-### Data Model
-* lib/recipes-data.js 
+### icons app使用icon
+* resources/icons/
+
+## public
+### img
+### icon
+
+## lib
+### routes.js
+### reciptes-data.js
+### activities.js
+### bookmarks.js
+
+
+
