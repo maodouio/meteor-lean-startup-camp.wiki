@@ -181,5 +181,14 @@ BookmarkCounts = new Meteor.Collection('bookmarkCounts');
 ### News
 ### BookmarkCounts
 
+## Work Flow 运转流程
+### Html -> Template
+### Event -> js
+### Router -> data
 
-
+## Template Appliance 模版应用
+### users
+### recipes
+### activities
+### bookmarks
+### news
