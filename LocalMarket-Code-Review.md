@@ -176,19 +176,20 @@ BookmarkCounts = new Meteor.Collection('bookmarkCounts');
 * bookmarks.js
 
 ## Data Design 数据设计
-### RecipesData
-### Activities
-### News
-### BookmarkCounts
+* RecipesData
+* Activities
+* News
+* BookmarkCounts
 
 ## Work Flow 运转流程
-### Html -> Template
-### Event -> js
-### Router -> data
+* Html -> Template
+* Event -> js
+* Router -> data
 
 ## Template Appliance 模版应用
-### users
-### recipes
-### activities
-### bookmarks
-### news
+* users
+* recipes
+* activities
+* bookmarks
+* news
+* notifications
