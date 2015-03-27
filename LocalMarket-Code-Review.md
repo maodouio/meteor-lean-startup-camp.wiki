@@ -1,4 +1,6 @@
 # LocalMarket Code Review
+
+### 内容纲要
 * Code Analysis 代码分析
 * Data Design 数据设计
 * Work Flow 运转流程
@@ -100,20 +102,64 @@ Activities.latest = function() {
 * lib/recipes-data.js 
   - RecipesData 大数组
 
-### What's Cooking
+#### 4 Bookmarks
+* lib/router.js
+```
+BookmarksController = RouteController.extend({
+  onBeforeAction: function() {
+    if (Meteor.user())
+      Meteor.subscribe('bookmarks');
+    else
+      Overlay.open('authOverlay');
+  },
+  data: function() {
+    if (Meteor.user())
+      return _.values(_.pick(RecipesData, Meteor.user().bookmarkedRecipeNames));
+  }
+});
+```
+* server/publications.js
+```
+Meteor.publish('bookmarkCounts', function() {
+  return BookmarkCounts.find();
+});
+
+```
+
+### 1 What's Cooking
 #### HTML View
 * client/templates/whats-cooking.html 
   - activities
 #### Data Model
 * lib/activities.js 
 
-### Our Recipes
+### 2 Our Recipes
 #### HTML View
 * client/templates/recipes.html
 * client/templates/recipe-item.html 
 
 #### Data Model
 * lib/recipes-data.js 
+
+### 3 News
+#### HTML View
+* client/templates/admin.html
+
+#### Data Model
+* lib/news.js 
+```
+News = new Mongo.Collection('news');
+```
+
+### 4 Bookmarks
+#### HTML View
+* client/templates/bookmarks.html
+
+#### Data Model
+* lib/bookmarks.js 
+```
+BookmarkCounts = new Meteor.Collection('bookmarkCounts');
+```
 
 ### resources
 #### splash app启动加载图片
