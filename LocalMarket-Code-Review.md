@@ -58,6 +58,27 @@ li@MacbookAir ~/Github/localmarket$ tree -L 2
   - HomeController 
   - Meteor.subscribe('latestActivity')
 
-### Homepage Item
+### Homepage Items
+* client/templates/home.js 
+  - activities
+  - featuredRecipes
 * What's Cooking
+  - activities
 * Our Recipes
+  - featuredRecipes
+
+## What's Cooking
+### HTML View
+* client/templates/whats-cooking.html 
+  - activities
+
+### Data Model
+* lib/activities.js 
+
+## Our Recipes
+### HTML View
+* client/templates/recipes.html
+* client/templates/recipe-item.html 
+
+### Data Model
+* lib/recipes-data.js 
