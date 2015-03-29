@@ -19,6 +19,8 @@ Welcome to the meteor-lean-startup-camp wiki!
 * [2015.03.13 毛豆网Meteor精益创业孵化营第一天 Kevin 讲课视频（百度盘地址）](http://pan.baidu.com/s/1sj2rxvv) 密码: jcxq
   - [刘吉洋](https://github.com/luckyyang) 贡献
 
-[麦子学院Kevin视频教程：node.js上最新HTML5开发框架-Meteor](http://www.maiziedu.com/lesson/3446/)
+* [麦子学院Kevin视频教程：node.js上最新HTML5开发框架-Meteor](http://www.maiziedu.com/lesson/3446/)
   - [刘吉洋](https://github.com/luckyyang) 贡献
-[免费初学者电子书：Your First Meteor Application](http://meteortips.com/)
+
+* [免费初学者电子书：Your First Meteor Application](http://meteortips.com/)
+  - [刘吉洋](https://github.com/luckyyang) 贡献
