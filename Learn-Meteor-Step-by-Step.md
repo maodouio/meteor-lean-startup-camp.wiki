@@ -1,13 +1,20 @@
 ## 1 预备知识
 * Install Tools
+  - Git and Github
+  - Robomongo
+  - Sublime Text
+  - Chrome
 * Commands
-* Git and Github
+  - meteor create/run/build/add/remove/add-platform/mongo/deploy/log
+  - git init/add/commit/push/branch/pull/fetch/rebase/log
 
 ## 2 Meteor基础
-* Template
-* Event
-* Helper
+* Basic Concept
+  - Template
+  - Event
+  - Helper
 * Meteor Deploy
+  - MUP/mup.json/settings
 
 ## 3 Mongo基础
 * Insert/Remove/Update/Find
