@@ -27,22 +27,34 @@
 
 ## 3 Mongo基础
 * Collections
+* Database Operations
   - Insert/Remove/Update/Find
+* Shell Methods
+  - find()/findOne()/insert()/remove()/update()
 * Robomongo
+  - Documents/Edit/View/Insert/Delete/Copy
 
 ## 4 User用户登录
 * package
   - weibo/qq
   - linkedin/github
 * Meteor.users
-  - onCreateUser
+  - onCreateUser()
   - ServiceConfiguration
 
 ## 5 Meteor进阶
 * Publish and Subscription
+  - Minimongo
+  - DDP
+  - cursor/record set
+  - Multiple Subscriptions 
+  - Publish with userFields
 * Allow and Deny
+  - insert/update/remove
 * Router
   - iron router
+  - Router.map()
+  - this.render()
 
 ## 6 常用package
 * simple-schema
