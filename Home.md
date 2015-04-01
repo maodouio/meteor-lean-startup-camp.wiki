@@ -30,3 +30,6 @@ Welcome to the meteor-lean-startup-camp wiki!
 
 * [Quora：What are some web applications built with Meteor.js?](http://www.quora.com/What-are-some-web-applications-built-with-Meteor-js)
   - [刘吉洋](https://github.com/luckyyang) 贡献
+
+* [一个Kevin分享的超级炫酷的网站](http://almsaeedstudio.com/themes/AdminLTE/index2.html)
+  - [limingth](https://github.com/limingth) 贡献
