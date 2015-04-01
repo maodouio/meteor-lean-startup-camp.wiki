@@ -24,6 +24,8 @@
   - meteor deploy/settings
   - meteor up/mup/mup.json
   - deploy to aliyun/amazon EC2
+* Meteor app file structure
+  - client/server/lib/public/packages/tests
 
 ## 3 Mongo基础
 * Collections
