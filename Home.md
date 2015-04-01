@@ -24,3 +24,9 @@ Welcome to the meteor-lean-startup-camp wiki!
 
 * [免费初学者电子书：Your First Meteor Application](http://meteortips.com/)
   - [刘吉洋](https://github.com/luckyyang) 贡献
+
+* [Quora：Which startups use Meteor in production?](http://www.quora.com/Which-startups-use-Meteor-in-production)
+  - [刘吉洋](https://github.com/luckyyang) 贡献
+
+* [Quora：What are some web applications built with Meteor.js?](http://www.quora.com/What-are-some-web-applications-built-with-Meteor-js)
+  - [刘吉洋](https://github.com/luckyyang) 贡献
