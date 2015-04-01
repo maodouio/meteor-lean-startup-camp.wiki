@@ -14,22 +14,34 @@
   - Event
   - Helper
 * Meteor Deploy
+  - meteor up
   - MUP/mup.json/settings
 
 ## 3 Mongo基础
 * Insert/Remove/Update/Find
 * Robomongo
 
-## 4 Meteor高级
-* Publish and Subscription
-* Allow and Deny
-
-## 5 User用户登录
+## 4 User用户登录
 * weibo/qq
 * linkedin/github
 
-## 6 Router设计
-* iron-router
+## 5 Meteor进阶
+* Publish and Subscription
+* Allow and Deny
+* Router
+  - iron router
+
+## 6 常用package
+* simple-schema
+* aldeed:autoform
+* underscore
+* anti:fake
+* momentjs:moment
+* reywood:publish-composite
+* bengott:avatar
+* ionic framework/UI 
+* meteoric:ionic
+* meteoric:autoform-ionic
 
 ## 7 项目1 Meteor微信app应用开发
 * 微信公众号
