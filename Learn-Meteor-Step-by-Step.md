@@ -1,5 +1,6 @@
 ## 1 预备知识
 * Install Tools
+  - Meteor
   - Git and Github
   - Robomongo
   - Sublime Text
@@ -9,21 +10,33 @@
   - git init/add/commit/push/branch/pull/fetch/rebase/log
 
 ## 2 Meteor基础
+* Meteor 7 Principles
+  - Data on the Wire
+  - Latency Compensation
+  - Full Stack Reactivity
 * Basic Concept
   - Template
   - Event
   - Helper
+  - Session
+  - Blaze and Handlebar
 * Meteor Deploy
-  - meteor up
-  - MUP/mup.json/settings
+  - meteor deploy/settings
+  - meteor up/mup/mup.json
+  - deploy to aliyun/amazon EC2
 
 ## 3 Mongo基础
-* Insert/Remove/Update/Find
+* Collections
+  - Insert/Remove/Update/Find
 * Robomongo
 
 ## 4 User用户登录
-* weibo/qq
-* linkedin/github
+* package
+  - weibo/qq
+  - linkedin/github
+* Meteor.users
+  - onCreateUser
+  - ServiceConfiguration
 
 ## 5 Meteor进阶
 * Publish and Subscription
