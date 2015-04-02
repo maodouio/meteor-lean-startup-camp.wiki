@@ -54,8 +54,7 @@
   - insert/update/remove
 
 ## 5 常用package
-* Router
-  - iron router
+* Iron router
   - Router.map()
   - this.render()
 * ionic framework/UI 
