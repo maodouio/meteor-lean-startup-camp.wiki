@@ -1,10 +1,6 @@
 ## 1 预备知识
 * Install Tools
-  - Meteor
-  - Git and Github
-  - Robomongo
-  - Sublime Text
-  - Chrome
+  - Meteor/Git and Github/Robomongo/Sublime Text/Chrome
 * Commands
   - meteor create/run/build/add/remove/add-platform/mongo/deploy/log
   - git init/add/commit/push/branch/pull/fetch/rebase/log
@@ -19,11 +15,9 @@
   - Latency Compensation
   - Full Stack Reactivity
 * Basic Concept
-  - Template
-  - Event
-  - Helper
-  - Session
-  - Blaze and Handlebar
+  - Template/Event/Helper
+  - Session/Reactive
+  - Blaze/Handlebar
 * Meteor Deploy
   - meteor deploy/settings
   - meteor up/mup/mup.json
