@@ -73,15 +73,23 @@
   - ServiceConfiguration
 
 ## 7 项目1 Meteor微信app应用开发
-* 微信公众号
-* 微信SDK
-* 微信用户信息获取
+* 微信app
+  - 微信公众号
+  - 微信SDK
 * 典型项目应用分析-活动行
+  - 微信用户信息获取
+  - 表单设计
+* 典型行业应用分析-滴滴打车（可选）
+  - 地图API
+  - 获取地理位置API
+  - O2O代码设计框架 
 
-## 8 项目2 Meteor滴滴拉屎项目开发
-* 地图API
-* 获取地理位置API
-* O2O代码设计框架
-* 典型行业应用分析-滴滴打车
+## 8 项目2 Meteor商城购物项目开发
+* LocalMarket 案例
+  － Code Analysis 代码分析
+  － Data Design 数据设计
+  － Work Flow 运转流程
+  － Template Appliance 模版应用
+
 
 
