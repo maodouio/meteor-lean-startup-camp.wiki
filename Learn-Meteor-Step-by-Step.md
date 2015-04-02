@@ -8,6 +8,10 @@
 * Commands
   - meteor create/run/build/add/remove/add-platform/mongo/deploy/log
   - git init/add/commit/push/branch/pull/fetch/rebase/log
+* Basics
+  - HTML5
+  - CSS/LESS
+  - JavaScript/CoffeeScript
 
 ## 2 Meteor基础
 * Meteor 7 Principles
@@ -29,7 +33,9 @@
   - js-files:publications/subscriptions/methods/collections/routes/seeds
 
 ## 3 Mongo基础
+* NoSQL vs SQL
 * Collections
+  - Schema
 * Database Operations
   - Insert/Remove/Update/Find
 * Shell Methods
