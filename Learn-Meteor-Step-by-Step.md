@@ -86,10 +86,9 @@
 
 ## 8 项目2 Meteor商城购物项目开发
 * LocalMarket 案例
-  － Code Analysis 代码分析
-  － Data Design 数据设计
-  － Work Flow 运转流程
-  － Template Appliance 模版应用
-
+  - Code Analysis 代码分析
+  - Data Design 数据设计
+  - Work Flow 运转流程
+  - Template Appliance 模版应用
 
 
