@@ -43,15 +43,7 @@
 * Robomongo
   - Documents/Edit/View/Insert/Delete/Copy
 
-## 4 User用户登录
-* package
-  - weibo/qq
-  - linkedin/github
-* Meteor.users
-  - onCreateUser()
-  - ServiceConfiguration
-
-## 5 Meteor进阶
+## 4 Meteor进阶
 * Publish and Subscription
   - Minimongo
   - DDP
@@ -60,22 +52,32 @@
   - Publish with userFields
 * Allow and Deny
   - insert/update/remove
+
+## 5 常用package
 * Router
   - iron router
   - Router.map()
   - this.render()
-
-## 6 常用package
-* simple-schema
-* aldeed:autoform
-* underscore
-* anti:fake
-* momentjs:moment
-* reywood:publish-composite
-* bengott:avatar
 * ionic framework/UI 
-* meteoric:ionic
-* meteoric:autoform-ionic
+  - meteoric:ionic
+  - meteoric:autoform-ionic
+* simple-schema
+  - aldeed:autoform
+* underscore
+  - each/map/reduce/find/filter/where
+* some other packages 
+  - reywood:publish-composite
+  - anti:fake
+  - momentjs:moment
+  - bengott:avatar
+
+## 6 User用户登录
+* package
+  - weibo/qq
+  - linkedin/github
+* Meteor.users
+  - onCreateUser()
+  - ServiceConfiguration
 
 ## 7 项目1 Meteor微信app应用开发
 * 微信公众号
