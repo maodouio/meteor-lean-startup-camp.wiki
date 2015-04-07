@@ -33,3 +33,5 @@ Welcome to the meteor-lean-startup-camp wiki!
 
 * [一个Kevin分享的超级炫酷的网站](http://almsaeedstudio.com/themes/AdminLTE/index2.html)
   - [limingth](https://github.com/limingth) 贡献
+* [关于Meteor的基本入门书](https://github.com/guokr321/book)
+  - [郭克](https://github.com/guokr321)
