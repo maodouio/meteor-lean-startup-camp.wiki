@@ -53,6 +53,7 @@ Welcome to the meteor-lean-startup-camp wiki!
 ## 9. meteorhunt
 * [Demo] http://meteorhunt.meteor.com/
 * [Code] https://github.com/meteoric/meteorhunt
+* [boilerplate] https://github.com/dalequi/meteor-meteoric-boilerplate
 
 ## 10. welog
 * [Demo] http://welog.meteor.com
