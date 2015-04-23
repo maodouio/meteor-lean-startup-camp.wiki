@@ -35,3 +35,7 @@ Welcome to the meteor-lean-startup-camp wiki!
   - [limingth](https://github.com/limingth) 贡献
 * [关于Meteor的基本入门书](https://github.com/guokr321/book)
   - [郭克](https://github.com/guokr321)
+
+* [Cordova:调用手机 media 功能的 API](https://gist.github.com/luckyyang/00286f1a505933d95b84)
+  - [刘吉洋](https://github.com/luckyyang) 贡献
+
