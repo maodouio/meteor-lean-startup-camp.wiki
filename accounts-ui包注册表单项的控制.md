@@ -1,3 +1,5 @@
+教程：http://meteortips.com/tutorial/custom-registration-form/
+
 文档：http://docs.meteor.com/#/full/accounts_ui_config
 
 Which fields to display in the user creation form. One of 'USERNAME_AND_EMAIL', 'USERNAME_AND_OPTIONAL_EMAIL', 'USERNAME_ONLY', or 'EMAIL_ONLY' (default).
