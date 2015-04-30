@@ -1,0 +1,1 @@
+https://github.com/Slava/tern-meteor-sublime
