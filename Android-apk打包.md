@@ -1,0 +1,1 @@
+Android apk打包：https://github.com/meteor/meteor/wiki/How-to-submit-your-Android-app-to-Play-Store
