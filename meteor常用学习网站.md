@@ -1,0 +1,3 @@
+- http://meteor.com
+- http://www.meteortuts.com/
+- https://www.eventedmind.com
