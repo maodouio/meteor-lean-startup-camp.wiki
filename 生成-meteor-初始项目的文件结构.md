@@ -1,0 +1,3 @@
+- https://github.com/matteodem/meteor-boilerplate
+- https://github.com/iron-meteor/iron-cli
+- https://github.com/SachaG/Void
