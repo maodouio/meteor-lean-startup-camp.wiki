@@ -3,6 +3,7 @@
 there are a few bugs reports related to this on https://github.com/meteoric/meteor-ionic/issues/130#issuecomment-87706446
 
 解决方法：
+
 1. Clone the repo into your app's packages directory:
 
   `$ cd yourApp/packages`
