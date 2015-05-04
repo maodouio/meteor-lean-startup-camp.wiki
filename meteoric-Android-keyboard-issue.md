@@ -2,12 +2,10 @@
 
 there are a few bugs reports related to this on https://github.com/meteoric/meteor-ionic/issues/130#issuecomment-87706446
 
-Please go directly to the ionic project github page to follow the changes. 
+1. Clone the repo into your app's packages directory:
 
-https://github.com/meteoric/meteor-ionic/issues/130 we have same issue as like, keyboard not showing up correctly in ios
+  `$ cd yourApp/packages`
 
-https://github.com/driftyco/ionic-plugins-keyboard/issues/37
+  `$ git clone https://github.com/meteoric/meteor-ionic.git meteoric:meteor-ionic`
 
-这是另外一个小组碰到的键盘问题，他们解决了，看看你们是不是同样问题
-
-Note: after some tries, found that we have to **remove com.ionic.keyboard dependency inside meteor-ionic to fix the keyboard overlay input issue**
+2. Removing the com.ionic.keyboard dependency (https://github.com/meteoric/meteor-ionic/blob/master/package.js#L8-L10). 
