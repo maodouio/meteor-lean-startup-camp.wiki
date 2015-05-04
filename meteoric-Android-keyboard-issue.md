@@ -1,7 +1,8 @@
-问题：用ionic 键盘显示后页面上顶，键盘隐藏后页面不下来，页面下半部分变成空白
+问题：用meteor-ionic 打包成的 apk 运行后，点击输入框，键盘跳出来后，键盘上面的页面整个变成白色（输入框消失）。键盘隐藏后，恢复正常。
 
 there are a few bugs reports related to this on https://github.com/meteoric/meteor-ionic/issues/130#issuecomment-87706446
 
+解决方法：
 1. Clone the repo into your app's packages directory:
 
   `$ cd yourApp/packages`
