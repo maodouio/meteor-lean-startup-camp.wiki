@@ -79,5 +79,5 @@ Starting android emulator
 
 # 注意：
 如果是64位的Ubuntu,Android SDK和模拟器需要32位的库，执行以下命令：
-sudo apt-get update  
+sudo apt-get update     
 sudo apt-get install --yes lib32z1 lib32stdc++6  
