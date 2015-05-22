@@ -29,7 +29,7 @@ sudo apt-get install ant
 
 # 设置环境变量
 
-打开/etc/profile，在最后，加上以下3行。   
+打开/etc/profile，在最后，加上以下3行（根据你自己Android SDK所在的目录修改）。   
 
 export ANDROID_HOME=/home/ysxt/adt-bundle-linux/sdk   
 export PATH=$ANDROID_HOME/tools:$ANDROID_HOME/build-tools:$PATH  
