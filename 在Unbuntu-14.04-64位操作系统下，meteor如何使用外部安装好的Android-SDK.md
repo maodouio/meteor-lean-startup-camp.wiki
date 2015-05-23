@@ -1,6 +1,6 @@
 在项目里 meteor add-platform android 即可添加 android 支持。如果是第一次做 android 应用，那么要先 meteor install-sdk android 安装 meteor 的 android 支持，相关文件会在 ~/.meteor/android-bundle 里。然后就可以 meteor run android。
 
-折腾了一天，还是无法正常安装Android SDK。用了VPN、用了代理来翻墙，各种安装、卸载、尝试，各种等待，尝试了n（n>10)次，每次总是在等待了很长时间后，报以下错误：  
+折腾了一天，还是无法为meteor安装Android SDK。用了VPN、用了代理来翻墙，各种安装、卸载、尝试，各种等待，尝试了n（n>5)次，每次总是在等待了很长时间后，报以下错误：    
 Installing Android Build Tools                 
 
 events.js:72  
@@ -11,8 +11,7 @@ Error: read ECONNRESET
     at Pipe.onread (net.js:558:19)  
 
 
-后来，脑子突然开窍了，想到了是否可以使用我已有的Android SDK（因为我之前做过Android 开发，机器上有SDK的环境），何必再为meteor去下载安装一份sdk呢。
-这个办法是可行的，为什么呢？其实，meteor早已经支持这种方式了。通过设置USE_GLOBAL_ADK环境来指定外部的Android SDK。
+后来，脑子突然开窍了，想到了是否可以使用我已有的Android SDK（因为我之前做过Android 开发，机器上有SDK的环境），何必再为meteor去下载安装一份sdk呢。这个办法是可行的，为什么呢？其实，meteor早已经支持这种方式了。通过设置USE_GLOBAL_ADK环境来指定外部的Android SDK。
 
 # 前提条件
 
@@ -29,11 +28,13 @@ sudo apt-get install ant
 
 # 设置环境变量
 
-打开/etc/profile，在最后，加上以下3行（根据你自己Android SDK所在的目录修改）。   
+打开/etc/profile，在最后，加上以下3行，保存退出。（根据你自己Android SDK所在的目录修改）     
 
 export ANDROID_HOME=/home/ysxt/adt-bundle-linux/sdk   
 export PATH=$ANDROID_HOME/tools:$ANDROID_HOME/build-tools:$PATH  
 export USE_GLOBAL_ADK=/home/ysxt/adt-bundle-linux/sdk  
+
+执行source /etc/profile，让环境变量起作用。
 
 # 检查build-tools目录下是否有21.0.0
 查看USE_GLOBAL_ADK目录下build-tools目录下是否有21.0.0，没有的话可以复制一个，改下名称，我的sdk里就没有（我有android-5.0，android-4.4.2等，我就是复制android-5.0，然后改下名称的）。为什么这么做呢，根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js（见2882-2900行），执行meteor install-sdk android时，meteor会去检查build-tools/21.0.0目录。
