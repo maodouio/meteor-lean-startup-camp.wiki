@@ -45,7 +45,7 @@ rm -rf ~/.meteor/android-bundle
 这一步很关键，之前的报错，就是在这一步报出来的，总是无法安装build-tools。
 
 # 检查system-images目录
-根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js（2932-2956行），首先会检查{USE_GLOBAL_ADK}/system-images/android-22/default/x86，没有的话，meteor会根据platform-tools去找一个你已经安装了的Android X86 image。(我的机器上，{USE_GLOBAL_ADK}/system-images/default/x86)
+根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js（2932-2956行）， 首先会检查{USE_GLOBAL_ADK}/system-images/android-22/default/x86，没有的话，meteor会根据platform-tools去找一个你已经安装了的Android X86 image。(我的机器上，{USE_GLOBAL_ADK}/system-images/default/x86)
 
 # 重新执行meteor install-sdk android
 ✓ Found Android SDK   
