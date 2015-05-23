@@ -41,11 +41,11 @@ export USE_GLOBAL_ADK=/home/ysxt/adt-bundle-linux/sdk
 rm -rf ~/.meteor/android-bundle     
 
 # 检查build-tools目录下是否有21.0.0
-查看USE_GLOBAL_ADK目录下build-tools目录下是否有21.0.0，没有的话可以复制一个，改下名称，我的sdk里就没有（我有android-5.0，android-4.4.2等，我就是复制android-5.0，然后改下名称的）。为什么这么做呢，根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js（见2882-2900行），执行meteor install-sdk android时，meteor会去检查build-tools/21.0.0目录。  
+查看USE_GLOBAL_ADK目录下build-tools目录下是否有21.0.0，没有的话可以复制一个，改下名称，我的sdk里就没有（我有android-5.0，android-4.4.2等，我就是复制android-5.0，然后改下名称的）。为什么这么做呢，根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js  （见2882-2900行），执行meteor install-sdk android时，meteor会去检查build-tools/21.0.0目录。  
 这一步很关键，之前的报错，就是在这一步报出来的，总是无法安装build-tools。
 
 # 检查system-images目录
-根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js（2932-2956行）， 首先会检查{USE_GLOBAL_ADK}/system-images/android-22/default/x86，没有的话，meteor会根据platform-tools去找一个你已经安装了的Android X86 image。(我的机器上，{USE_GLOBAL_ADK}/system-images/default/x86)
+根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js  （见2932-2956行）， 首先会检查{USE_GLOBAL_ADK}/system-images/android-22/default/x86，没有的话，meteor会根据platform-tools去找一个你已经安装了的Android X86 image。(我的机器上，{USE_GLOBAL_ADK}/system-images/default/x86)
 
 # 重新执行meteor install-sdk android
 ✓ Found Android SDK   
