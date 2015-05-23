@@ -85,7 +85,7 @@ Starting android emulator
 
 => App running at: http://localhost:3000/  
 
-此时，已经看到，我的meteor app运行在andoid模拟器上了！！  
+此时，已经看到，我的meteor app运行在android模拟器上了！！  
 
 
 # 注意：
