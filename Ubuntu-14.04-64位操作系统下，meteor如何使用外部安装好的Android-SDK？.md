@@ -41,6 +41,10 @@ export USE_GLOBAL_ADK=/home/ysxt/adt-bundle-linux/sdk
 删除meteor目录下的android-bundle，避免干扰。  
 rm -rf ~/.meteor/android-bundle     
 
+# 运行Android SDK Manager
+打开终端，敲入android，运行Android SDK Manager   
+选中（Tools）Android SDK Build-tools 21、（Android 4.4.2（API 19））Intel X86 Atom System Image、（Extras）Android Support Library包，点击安装。
+
 # 检查build-tools目录下是否有21.0.0
 查看USE_GLOBAL_ADK目录下build-tools目录下是否有21.0.0，没有的话可以复制一个，改下名称，我的sdk里就没有（我有android-5.0，android-4.4.2等，我就是复制android-5.0，然后改下名称的）。为什么这么做呢，根据https://github.com/meteor/meteor/blob/devel/tools/commands-cordova.js  （见2882-2900行），执行meteor install-sdk android时，meteor会去检查build-tools/21.0.0目录。  
 这一步很关键，之前的报错，就是在这一步报出来的，总是无法安装build-tools。
