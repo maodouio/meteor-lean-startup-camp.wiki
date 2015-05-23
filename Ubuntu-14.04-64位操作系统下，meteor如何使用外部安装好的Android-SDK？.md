@@ -26,7 +26,7 @@ sudo apt-get install oracle-java8-installer
 sudo apt-get install ant  
 
 # 安装Android SDK
-使用VPN或者代理，先下载Android SDK。（我安装的是adt-bundle-linux-x86_64-20140321.zip，大家可以从网上搜到）
+使用VPN或者代理，先下载Android SDK，解压安装即可。（我安装的是adt-bundle-linux-x86_64-20140321.zip，大家可以从网上搜到）
 
 # 设置环境变量
 打开/etc/profile，在最后，加上以下3行，保存退出。（根据你自己Android SDK所在的目录修改）     
