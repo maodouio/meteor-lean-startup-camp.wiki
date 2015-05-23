@@ -14,7 +14,6 @@ Error: read ECONNRESET
 后来，脑子突然开窍了，想到了是否可以使用我已有的Android SDK（因为我之前做过Android 开发，机器上有SDK的环境），何必再为meteor去下载安装一份sdk呢。这个办法是可行的，为什么呢？其实，meteor早已经支持这种方式了。通过设置USE_GLOBAL_ADK环境来指定外部的Android SDK。
 
 # 前提条件
-
 除了安装了的Anddroid SDK，还得安装jdk、apache-ant，可以敲下java,javac,ant来验证下是否安装。如果没有安装，则需要先安装jdk，apache-ant。
 
 
@@ -26,8 +25,10 @@ sudo apt-get install oracle-java8-installer
 # 安装Apache Ant
 sudo apt-get install ant  
 
-# 设置环境变量
+# 安装Android SDK
+使用VPN或者代理，先下载Android SDK。（我安装的是adt-bundle-linux-x86_64-20140321.zip，大家可以从网上搜下）
 
+# 设置环境变量
 打开/etc/profile，在最后，加上以下3行，保存退出。（根据你自己Android SDK所在的目录修改）     
 
 export ANDROID_HOME=/home/ysxt/adt-bundle-linux/sdk   
