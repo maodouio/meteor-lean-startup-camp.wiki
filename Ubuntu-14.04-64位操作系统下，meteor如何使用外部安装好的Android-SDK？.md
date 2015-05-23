@@ -11,7 +11,7 @@ Error: read ECONNRESET
     at Pipe.onread (net.js:558:19)  
 
 
-后来，脑子突然开窍了，想到了是否可以使用我已有的Android SDK（因为我之前做过Android 开发，机器上有SDK的环境），何必再为meteor去下载安装一份sdk呢。这个办法是可行的，为什么呢？其实，meteor早已经支持这种方式了。通过设置USE_GLOBAL_ADK环境来指定外部的Android SDK。
+后来，脑子突然开窍了，想到了是否可以使用我已有的Android SDK（因为我之前做过Android 开发，机器上有SDK的环境），何必再为meteor去下载安装一份SDK呢？这个办法是可行的，为什么呢？其实，meteor早已经支持这种方式了。通过设置USE_GLOBAL_ADK环境变量来指定外部的Android SDK。
 
 # 前提条件
 除了安装了的Anddroid SDK，还得安装jdk、apache-ant，可以敲下java,javac,ant来验证下是否安装。如果没有安装，则需要先安装jdk，apache-ant。
