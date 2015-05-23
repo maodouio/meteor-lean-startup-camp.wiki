@@ -15,7 +15,7 @@ Error: read ECONNRESET
 
 # 前提条件
 
-除了安装了的Anddroid SDK，还得安装jdk、apache-ant，可以敲下java,javac,ant来验证下是否安装，如果没有需要首先安装jdk，apache-ant。
+除了安装了的Anddroid SDK，还得安装jdk、apache-ant，可以敲下java,javac,ant来验证下是否安装。如果没有安装，需要首先安装jdk，apache-ant。
 
 
 # 安装JDK
