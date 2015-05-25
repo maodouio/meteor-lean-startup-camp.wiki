@@ -1,6 +1,4 @@
-Android apk打包：https://github.com/meteor/meteor/wiki/How-to-submit-your-Android-app-to-Play-Store
-
-Meteor android apk 打包 官方api：https://github.com/meteor/meteor/wiki/How-to-submit-your-Android-app-to-Play-Store
+Meteor android apk 打包 官方教程：https://github.com/meteor/meteor/wiki/How-to-submit-your-Android-app-to-Play-Store
 
 首先进入你的所要打包的meteor工程
 
