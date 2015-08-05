@@ -39,3 +39,5 @@ Welcome to the meteor-lean-startup-camp wiki!
 * [Cordova:调用手机 media 功能的 API](https://gist.github.com/luckyyang/00286f1a505933d95b84)
   - [刘吉洋](https://github.com/luckyyang) 贡献
 
+* [Meteor 中文社区](http://www.meteorhub.org/)
+* [Meteor 中文文档](https://github.com/MeteorHub/meteor-doc-cn)
